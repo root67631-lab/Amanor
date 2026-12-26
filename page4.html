@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Դու գտար քո նվերը! 🎁</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 16px;
+  overflow-x: hidden;
+  font-family: 'Noto Sans Armenian', sans-serif;
+  color: white;
+  background:
+    radial-gradient(ellipse at 50% 0%, #286344 0%, transparent 55%),
+    linear-gradient(145deg, #061e15, #103d29 55%, #03170f);
+}
+
+.snow {
+  position: fixed;
+  top: -10px;
+  color: white;
+  pointer-events: none;
+  z-index: 1;
+  animation: fall linear infinite;
+  opacity: .8;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 580px;
+  position: relative;
+  z-index: 2;
+  animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.top {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.stars {
+  font-size: 27px;
+  color: #e6d18b;
+  letter-spacing: 12px;
+}
+
+.top p {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #d5edda;
+  margin-top: 15px;
+}
+
+.card {
+  position: relative;
+  background: linear-gradient(145deg, #164d32, #0c3825);
+  color: #fff8df;
+  border-radius: 22px;
+  padding: 38px 29px;
+  box-shadow: 0 20px 65px #0009;
+  border: 2px solid #c4a65a;
+  text-align: center;
+}
+
+.card:before {
+  content: "✦";
+  position: absolute;
+  top: 13px;
+  right: 19px;
+  font-size: 25px;
+  color: #e6ce83;
+}
+
+.card:after {
+  content: "✦";
+  position: absolute;
+  bottom: 13px;
+  left: 19px;
+  font-size: 25px;
+  color: #e6ce83;
+}
+
+.logo {
+  display: block;
+  width: 210px;
+  height: 210px;
+  object-fit: contain;
+  border-radius: 18px;
+  margin: 0 auto 20px;
+  animation: bounce 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 15px #e6ce8370);
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+.label {
+  color: #e8d18b;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 27px;
+  line-height: 1.6;
+  color: #ffe5a2;
+  margin: 0 0 20px;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e4c878;
+  margin: 23px 0;
+}
+
+.separator:before,
+.separator:after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: #9e8952;
+}
+
+.message {
+  font-size: 17px;
+  line-height: 2;
+  font-weight: 500;
+  color: #f1f6e8;
+}
+
+.highlight {
+  color: #ffdc8a;
+  font-weight: 700;
+}
+
+.final-gift {
+  font-size: 65px;
+  margin: 20px 0;
+  animation: giftPulse 2s ease-in-out infinite;
+}
+
+@keyframes giftPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.13);
+  }
+}
+
+.footer {
+  color: #e9d28d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 25px;
+}
+
+.bottom {
+  text-align: center;
+  margin-top: 25px;
+  color: #d5edda;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.bottom span {
+  color: #f5d58a;
+}
+
+@media(max-width: 420px) {
+  .card {
+    padding: 34px 20px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+  .message {
+    font-size: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top">
+    <div class="stars">✦ ❄ ✦</div>
+    <p>ՔՈ ԱՐԿԱԾԸ ՀԱՍԱՎ ԱՎԱՐՏԻՆ</p>
+  </div>
+
+  <div class="card">
+
+    <img src="ded-moroz.png" class="logo" alt="Дед Мороз">
+
+    <div class="label">ՇՆՈՐՀԱՎՈՐՈՒՄ ԵՄ!</div>
+
+    <h1>Կեցցե՛ս, ապրե՛ս! 🥳</h1>
+
+    <div class="separator">✧ ❄ ✧</div>
+
+    <div class="message">
+
+      Դու անցար բոլոր փորձությունները և գտար քո վերջին հուշումը։ ❤️
+
+      <br><br>
+
+      <span class="highlight">
+      Իսկ հիմա ամենակարևոր պահն է...
+      </span>
+
+      <br><br>
+
+      Քո երկար սպասված նվերը քեզ է սպասում հենց տոնածառի տակ։ 🎄🎁🎄🎁
+
+    </div>
+
+    <div class="final-gift">🎄✨🎄✨</div>
+
+    <div class="separator">✧ ❄ ✧</div>
+
+    <div class="footer">
+      Վազի՛ր, ստացի՛ր քո նվերը և վայելի՛ր տոնական հրաշքը։ ❤️
+
+      <br><br>
+
+      Շնորհավոր Ամանոր և Սուրբ Ծնունդ! 🎄
+    </div>
+
+  </div>
+
+  <div class="bottom">
+    ✨ <span>ՔՈ ՀՐԱՇՔՆ ԱՐԴԵՆ ՍՊԱՍՈՒՄ Է ՔԵԶ</span> ✨
+  </div>
+
+</div>
+
+<script>
+for (let i = 0; i < 45; i++) {
+  const snow = document.createElement('div');
+  snow.className = 'snow';
+  snow.textContent = Math.random() > .5 ? '❄' : '•';
+  snow.style.left = Math.random() * 100 + 'vw';
+  snow.style.fontSize = (Math.random() * 12 + 7) + 'px';
+  snow.style.animationDuration = (Math.random() * 8 + 5) + 's';
+  snow.style.animationDelay = (-Math.random() * 12) + 's';
+  document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
